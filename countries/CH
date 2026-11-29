@@ -4,5 +4,7 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQqNCy0LXQudGG0LDRgNC40Y8=
-vless://50414e45-4c5f-5a45-5553-442eb64cf8be@194.154.29.245:443?encryption=none&fp=firefox&path=/stream/PANEL_ZEUS/442eb64cf8be&security=tls&sni=2gz7b3ebutms.ergte1098ewtg.workers.dev&type=ws#🇨🇭 Швейцария 1 Cloudflare, Inc.
-vless://0ab4c9ba-9fba-4b89-9ab0-45ee78a1af9a@153.56.231.146:443?encryption=none&fp=firefox&pbk=6xP53Ah-3bPdiJI0GZdINzTqDIwVX4vFtd0WdkZ4l20&security=reality&serviceName=7018e4c1798f&sid=f88d016a50b0ab12&sni=5509f1g.ch4.h1clayd.click&type=grpc#🇨🇭 Швейцария 2 Private Layer INC
+vless://fb721937-6284-4892-9cbd-c3ba2cb66b4a@95.215.108.91:2083?encryption=none&fp=firefox&path=/transport/xhttp&security=tls&sni=95-215-108-91.sslip.io&type=xhttp#🇨🇭 Швейцария 1 ASTRA NETWORKS LTD
+vless://ba354b38-6212-417e-822e-eb8eeb560bc5@37.143.131.52:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4&security=reality&sid=1c5869a95671bcb0&sni=ch-zrh1.connect.accessboy.com&type=tcp#🇨🇭 Швейцария 2 BrainStorm Network, Inc
+vless://50414e45-4c5f-5a45-5553-442eb64cf8be@194.154.29.245:443?encryption=none&fp=firefox&path=/stream/PANEL_ZEUS/442eb64cf8be&security=tls&sni=2gz7b3ebutms.ergte1098ewtg.workers.dev&type=ws#🇨🇭 Швейцария 3 Cloudflare, Inc.
+hysteria2://lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k@193.238.155.48:443?sni=n50.neproxy.net#🇨🇭 Швейцария 4 ROUTE 95 LLC

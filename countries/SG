@@ -1,0 +1,9 @@
+#profile-update-interval: 1
+#profile-title: AkresVPN
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/AkresMC
+#profile-web-page-url: https://vpn.akres.fun
+#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQodC40L3Qs9Cw0L/Rg9GA
+vless://11fdfd9a-ed3b-40d4-99c0-52f050a736f4@172.237.70.252:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=GPLiVqQNF-lxA6mZDr1gHuTPKdXPQ4CkHQCgScxZ0yk&security=reality&sid=39f854fc3eea037d&sni=amp-api-edge.apps.apple.com&type=tcp#🇸🇬 Сингапур 1 Akamai Technologies, Inc.
+vless://2098ca45-e61c-001d-ad7d-8badb6b154f4@84.32.108.51:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=1TtWNQhTJr_3H7-ypMw4EiLzVxy22AzUtMiE5JmQMl4&security=reality&sid=1c5869a95671bcb0&sni=nl-ams1.connect.accessboy.com&type=tcp#🇸🇬 Сингапур 2 BrainStorm Network, Inc
+vless://2444df7f-4a0c-45bd-9c62-25a7ff8c4dba@194.135.23.163:443?encryption=none&extra={"noGRPCHeader":false,"scMaxEachPostBytes":1000000,"scMinPostsIntervalMs":30,"scStreamUpServerSecs":"20-80","xPaddingBytes":"100-1000","xmux":{"cMaxReuseTimes":0,"hKeepAlivePeriod":30,"hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3600","maxConcurrency":0,"maxConnections":"1-2"}}&fp=firefox&pbk=PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8&security=reality&sid=0123456789abcdef&sni=www.sutd.edu.sg&type=xhttp#🇸🇬 Сингапур 3 Hetzner Online GmbH
