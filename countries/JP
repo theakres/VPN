@@ -4,7 +4,5 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQr9C/0L7QvdC40Y8=
-vless://56439704-a3ae-4b01-9a04-403b8ec3e239@104.105.134.192:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=DGV-9Lg644FPM3ylB0nEMbgYN1bFA06MNpWAOt38C1Y&security=reality&sid=f1e9161712f1a07b&sni=amp-api-edge.apps.apple.com&type=tcp#🇯🇵 Япония 1 Akamai Technologies, Inc.
-vless://4778eb4d-21e3-4c19-96e5-75c838ca5921@172.81.96.4:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw&security=reality&sid=6fe1b8edbe2e29e7&sni=www.17173.com&type=tcp#🇯🇵 Япония 2 JT TELECOM INTERNATIONAL PTE.LTD.
-vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?encryption=none&fp=firefox&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc#🇯🇵 Япония 3 Oracle Corporation
-vless://fc103ea8-750e-4fd5-8263-4cbf985537b1@107.148.2.39:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=bV_aPGlygkKzS8pTeDnO5wMSKYyPPwMD-2onTzzFj2Y&security=reality&sid=8cba9f8699227340&sni=www.17173.com&type=tcp#🇯🇵 Япония 4 PEG TECH INC
+vless://4778eb4d-21e3-4c19-96e5-75c838ca5921@172.81.96.4:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw&security=reality&sid=6fe1b8edbe2e29e7&sni=www.17173.com&type=tcp#🇯🇵 Япония 1 JT TELECOM INTERNATIONAL PTE.LTD.
+vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?encryption=none&fp=firefox&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc#🇯🇵 Япония 2 Oracle Corporation

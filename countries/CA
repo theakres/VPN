@@ -4,5 +4,6 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQmtCw0L3QsNC00LA=
-vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20129?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8&security=reality&sid=0c68c075fb4afb06&sni=betmenvpn.store&type=tcp#🇨🇦 Канада 1 HOST TELECOM LTD
-vless://d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e@185.194.29.222:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=LNpSD3-_dlzOblmmhvVJDhWGHQuWnNbgYfQAm97vYSA&security=reality&sid=4a5ef9e5f531b7f7&sni=kan.shtormovoy.online&type=tcp#🇨🇦 Канада 2 ZhouyiSat Communications
+vless://055942d5-ddb5-4319-9646-7cc6259754e5@81.19.140.6:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&fp=firefox&security=tls&serviceName=media.playback.v1.SessionGateway&sni=1yfar9g4rb.ca.rpc.instacheck.top&type=grpc#🇨🇦 Канада 1 GLOBAL CONNECTIVITY SOLUTIONS LLP
+vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@179.255.176.26:20129?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=UMxsvJW2VnITcnoBmK9AiMWK0iDZptSGTKY6l6cYfB8&security=reality&sid=0c68c075fb4afb06&sni=betmenvpn.store&type=tcp#🇨🇦 Канада 2 HOST TELECOM LTD
+vless://d94fc5c6-f0b6-4e7a-ade3-bafd43207d0e@185.194.29.222:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=LNpSD3-_dlzOblmmhvVJDhWGHQuWnNbgYfQAm97vYSA&security=reality&sid=4a5ef9e5f531b7f7&sni=kan.shtormovoy.online&type=tcp#🇨🇦 Канада 3 ZhouyiSat Communications
