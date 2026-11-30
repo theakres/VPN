@@ -4,7 +4,6 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQktC10LvQuNC60L7QsdGA0LjRgtCw0L3QuNGP
-hysteria2://55f3f429-0b7d-489e-b2c4-3a735ac5a405@37.18.15.116:5555?sni=wl11.white-dns.cloud#🇬🇧 Великобритания 1 Packet Star Networks Limited
-vless://50886df8-0d59-4c7b-9bda-08016476147b@178.107.52.227:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fOB0mrJLl_z94KeAZCrTsLAPr44tG16oWRGFZgKufQY&security=reality&sid=d1eb7d8814305979&sni=178.107.52.227&type=tcp#🇬🇧 Великобритания 2 Packet Star Networks Limited
-vless://56722b23-ac9f-4fa9-aed1-5893e435aa8f@50.7.154.83:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.mediasvyaz.cc&type=tcp#🇬🇧 Великобритания 3 FDCservers.net
-vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.182.46:443?encryption=none&fp=firefox&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=h20.smart-life.agency&type=grpc#🇬🇧 Великобритания 4 OVH SAS
+vless://56722b23-ac9f-4fa9-aed1-5893e435aa8f@50.7.154.83:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.mediasvyaz.cc&type=tcp#🇬🇧 Великобритания 1 FDCservers.net
+vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.182.46:443?encryption=none&fp=firefox&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=h20.smart-life.agency&type=grpc#🇬🇧 Великобритания 2 OVH SAS
+vless://50886df8-0d59-4c7b-9bda-08016476147b@178.107.52.227:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fOB0mrJLl_z94KeAZCrTsLAPr44tG16oWRGFZgKufQY&security=reality&sid=d1eb7d8814305979&sni=178.107.52.227&type=tcp#🇬🇧 Великобритания 3 Packet Star Networks Limited
