@@ -4,9 +4,8 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQktC10LvQuNC60L7QsdGA0LjRgtCw0L3QuNGP
-vless://8fe5ce0e-ccb9-45f6-a803-eb7e82176283@46.38.138.109:443?encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&fp=firefox&host=media-netcore.woice.top&path=/api/v2/socket&security=tls&sni=media-netcore.woice.top&type=xhttp#🇬🇧 Великобритания 1 AEZA GROUP LLC
-vless://8fe5ce0e-ccb9-45f6-a803-eb7e82176283@92.42.207.148:443?encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&fp=firefox&host=media.woice.top&path=/api/v2/socket&security=tls&sni=media.woice.top&type=xhttp#🇬🇧 Великобритания 2 AEZA GROUP LLC
-vless://8fe5ce0e-ccb9-45f6-a803-eb7e82176283@5.57.39.162:443?encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&fp=firefox&host=metrics.woice.top&path=/api/v2/socket&security=tls&sni=metrics.woice.top&type=xhttp#🇬🇧 Великобритания 3 AEZA GROUP LLC
-hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?sni=mother-earth.fyi#🇬🇧 Великобритания 4 Evgenii Konstantinov
-vless://fda89998-7e9a-4494-857a-cd0d00661b58@154.9.227.100:443?encryption=none&fp=firefox&host=uk1.connectsuite.org&path=/cdn-cgi/ws&security=tls&sni=uk1.connectsuite.org&type=ws#🇬🇧 Великобритания 5 OVH SAS
-vless://f2aeda2b-7da7-4a90-ad29-54c0e1d5ff7f@64.177.47.10:8443?encryption=none&fp=firefox&security=tls&sni=diyichongdi.us.ci&type=tcp#🇬🇧 Великобритания 6 YUNYOO LTD
+vless://8fe5ce0e-ccb9-45f6-a803-eb7e82176283@5.57.39.162:443?encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&fp=firefox&host=metrics.woice.top&path=/api/v2/socket&security=tls&sni=metrics.woice.top&type=xhttp#🇬🇧 Великобритания 1 AEZA GROUP LLC
+hysteria2://900c8c92-1979-4c7c-8f2f-63e87d53d8fe@128.254.186.113:13337?sni=mother-earth.fyi#🇬🇧 Великобритания 2 Evgenii Konstantinov
+vless://fda89998-7e9a-4494-857a-cd0d00661b58@154.9.227.100:443?encryption=none&fp=firefox&host=uk1.connectsuite.org&path=/cdn-cgi/ws&security=tls&sni=uk1.connectsuite.org&type=ws#🇬🇧 Великобритания 3 OVH SAS
+vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@193.202.113.122:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=65d6SIYIqiX-SN4vx_BnNiQJ8Lnr0HAgUKoT7WgWRgI&security=reality&sid=ee169e93d3c277a1&sni=170.0.0.192.in-addr.arpa&type=tcp#🇬🇧 Великобритания 4 WEYRO LTD
+vless://f2aeda2b-7da7-4a90-ad29-54c0e1d5ff7f@64.177.47.10:8443?encryption=none&fp=firefox&security=tls&sni=diyichongdi.us.ci&type=tcp#🇬🇧 Великобритания 5 YUNYOO LTD

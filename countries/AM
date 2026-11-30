@@ -1,0 +1,8 @@
+#profile-update-interval: 1
+#profile-title: AkresVPN
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/AkresMC
+#profile-web-page-url: https://vpn.akres.fun
+#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQkNGA0LzQtdC90LjRjw==
+vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8449?encryption=none&fp=firefox&security=tls&serviceName=Arma2ra&sni=arma2ra.ru&type=grpc#🇦🇲 Армения 1 Andrii Malynovskyi
+vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8450?encryption=none&fp=firefox&security=tls&serviceName=Arma2ra&sni=arma2ra.ru&type=grpc#🇦🇲 Армения 2 Andrii Malynovskyi

@@ -5,13 +5,14 @@
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiBWTEVTUyA+IGdSUEM=
 vless://36e6254c-f007-4bcd-a0ea-5bb9ba6d3e41@194.59.40.218:443?encryption=none&fp=firefox&pbk=03rWe2oHH0aVJWSexO9jo_RB9keiVp6JOhxy-wATwXs&security=reality&serviceName=vectornest.index.v1.Query&sid=baaf8fa45965170e&sni=vector.execut4ble.site&type=grpc#🇩🇪 Германия 1 dataforest GmbH
-vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@212.115.55.88:8443?encryption=none&fp=firefox&security=tls&serviceName=vless-grpc-reality&sni=lesnoy-cherdak.duckdns.org&type=grpc#🇩🇪 Германия 2 NODE HOST LIMITED
-vless://a184841a-15ac-49c1-a8b2-43a3867cd202@45.145.56.39:443?encryption=none&fp=firefox&security=tls&sni=de.omgcloud.ru&type=grpc#🇩🇪 Германия 3 Tabunscic Anatoli
+vless://a184841a-15ac-49c1-a8b2-43a3867cd202@45.145.56.39:443?encryption=none&fp=firefox&security=tls&sni=de.omgcloud.ru&type=grpc#🇩🇪 Германия 2 Tabunscic Anatoli
+vless://b8c84a69-92ee-4834-81c5-f8533a8cb606@213.178.141.247:443?encryption=none&fp=firefox&security=tls&serviceName=grpc&sni=edge-de2.lindenpixel.com&type=grpc#🇩🇪 Германия 3 WEYRO LTD
 vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@153.56.231.73:443?encryption=none&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc#🇳🇱 Нидерланды 1 H1CLOUD LTD
-vless://a184841a-15ac-49c1-a8b2-43a3867cd202@193.41.86.1:443?encryption=none&fp=firefox&security=tls&sni=193.41.86.1&type=grpc#🇳🇱 Нидерланды 2 NetCrafters OU
-vless://5906ddb5-a711-4f9b-ac34-2c91bbf22e61@85.93.10.23:443?encryption=none&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=public-r9f9.darklinesrv.com&type=grpc#🇳🇱 Нидерланды 3 TAKEHOST OU
+vless://cda0862a-0f87-4be9-8ed8-1d0c9e382839@13.141.37.181:443?encryption=none&fp=firefox&pbk=PD8Jdlg3xB9QY--jwQjp8PFPzCS8-Oryw6-HWBcHMFU&security=reality&serviceName=204adda7e3da&sid=d3bd772514c87d28&sni=717252g.nl8.h1clayd.click&type=grpc#🇳🇱 Нидерланды 2 H1CLOUD LTD
+vless://a184841a-15ac-49c1-a8b2-43a3867cd202@193.41.86.1:443?encryption=none&fp=firefox&security=tls&sni=193.41.86.1&type=grpc#🇳🇱 Нидерланды 3 NetCrafters OU
+vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8449?encryption=none&fp=firefox&security=tls&serviceName=Arma2ra&sni=arma2ra.ru&type=grpc#🇦🇲 Армения 1 Andrii Malynovskyi
+vless://bc674dd1-a012-4e15-b0aa-08dc09999837@77.90.25.145:8450?encryption=none&fp=firefox&security=tls&serviceName=Arma2ra&sni=arma2ra.ru&type=grpc#🇦🇲 Армения 2 Andrii Malynovskyi
 vless://cd7c637f-372f-4c39-a8e4-958a4e400e38@170.168.4.7:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&fp=firefox&security=tls&serviceName=media.playback.v1.SessionGateway&sni=yy5x5n9c0v.fl.rpc.instacheck.top&type=grpc#🇫🇮 Финляндия 1 HOST TELECOM LTD
 vless://0bd8c571-79e9-413a-8d82-e59ee8654834@77.90.161.15:443?encryption=none&fp=firefox&security=tls&serviceName=mobile.api.Event&sni=help-b8i3.saffronheath.org&type=grpc#🇫🇮 Финляндия 2 Senko Digital LLC
-vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@31.76.114.26:8443?encryption=none&fp=firefox&pbk=36xnMidNPz8LC4SBxIFk3OW7ov1nl3n4s46S1IGbhGo&security=reality&serviceName=vless-grpc-reality&sid=d2b6ca7e6f48b430&sni=severny-bloknot.duckdns.org&type=grpc#🇫🇮 Финляндия 3 SERV.HOST GROUP LTD
 vless://0a858d87-6ae3-4eea-b6cb-b18521dc23c7@62.60.232.146:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&fp=firefox&security=tls&serviceName=media.playback.v1.SessionGateway&sni=vxsb7qo98c.hk.rpc.instacheck.top&type=grpc#🇭🇰 Гонконг GLOBAL CONNECTIVITY SOLUTIONS LLP
-vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?encryption=none&fp=firefox&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc#🇯🇵 Япония Oracle Corporation
+vless://055942d5-ddb5-4319-9646-7cc6259754e5@5.180.20.89:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&fp=firefox&security=tls&serviceName=media.playback.v1.SessionGateway&sni=check-kz1.kz.rpc.instacheck.top&type=grpc#🇰🇿 Казахстан NLS Kazakhstan LLC
