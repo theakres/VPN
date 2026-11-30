@@ -4,5 +4,7 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQr9C/0L7QvdC40Y8=
-vless://92e86992-a5bc-4ab2-85fe-05c3a84cf01d@104.105.134.216:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=ctfRbGRCNDCoX7L36dTmHRH9US1-KXfsYVXpwZMIRVg&security=reality&sid=e7e32e49c880e4a3&sni=amp-api-edge.apps.apple.com&type=tcp#🇯🇵 Япония 1 Akamai Technologies, Inc.
-vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?encryption=none&fp=firefox&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc#🇯🇵 Япония 2 Oracle Corporation
+hysteria2://f9a14d86-0df3-430b-a130-d3b1e7dbc90d@209.33.172.176:443?sni=depotrule.cleanfoodshop.org#🇯🇵 Япония 1 BAGE CLOUD LLC
+hysteria2://f9a14d86-0df3-430b-a130-d3b1e7dbc90d@209.33.173.19:443?sni=bronzecrawler.cleanfoodshop.org#🇯🇵 Япония 2 BAGE CLOUD LLC
+vless://41182070-0fcf-48c1-8038-a7f4742555db@104.105.134.223:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qaLGkXbxOhpQEA5jvxDfFW2LNhkayG5uwDQXJJ4EIzk&security=reality&sid=6d2da03c9537d40b&sni=amp-api-edge.apps.apple.com&type=tcp#🇯🇵 Япония 3 Akamai Technologies, Inc.
+vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?encryption=none&fp=firefox&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc#🇯🇵 Япония 4 Oracle Corporation

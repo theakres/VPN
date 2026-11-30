@@ -4,6 +4,5 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQk9C+0L3QutC+0L3Qsw==
-vless://e55bffe8-4ffb-43e5-8e65-807c6010dc70@204.115.18.143:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=l2LZUHHMVVbZwaIhBlMr-Vdpfo7I6_oFyOQdgZywOjI&security=reality&sid=2fa9b0474b689aff&sni=hk01.static-s3.org&type=tcp#🇭🇰 Гонконг 1 AdaptGroup LLC
-vless://0a858d87-6ae3-4eea-b6cb-b18521dc23c7@62.60.232.146:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&fp=firefox&security=tls&serviceName=media.playback.v1.SessionGateway&sni=vxsb7qo98c.hk.rpc.instacheck.top&type=grpc#🇭🇰 Гонконг 2 GLOBAL CONNECTIVITY SOLUTIONS LLP
-hysteria2://alvin9999.com@42.200.230.199:34567?sni=quick.634570.xyz#🇭🇰 Гонконг 3 PCCW IMS Limited
+vless://0a858d87-6ae3-4eea-b6cb-b18521dc23c7@62.60.232.146:8890?encryption=mlkem768x25519plus.native.1rtt.9LGqA2Qgkv1zpUlXJJSFE6nIQgUbGXhD5vlT8aJvezA&fp=firefox&security=tls&serviceName=media.playback.v1.SessionGateway&sni=vxsb7qo98c.hk.rpc.instacheck.top&type=grpc#🇭🇰 Гонконг 1 GLOBAL CONNECTIVITY SOLUTIONS LLP
+hysteria2://alvin9999.com@42.200.231.107:34567?sni=quick.634570.xyz#🇭🇰 Гонконг 2 PCCW IMS Limited
