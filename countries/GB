@@ -1,0 +1,14 @@
+#profile-update-interval: 1
+#profile-title: AkresVPN
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/AkresMC
+#profile-web-page-url: https://vpn.akres.fun
+#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQktC10LvQuNC60L7QsdGA0LjRgtCw0L3QuNGP
+vless://fc8c97f4-2864-4ded-9c16-c0393c49831a@45.135.235.255:443?encryption=none&fp=firefox&host=worker3.hefil40378.workers.dev&path=/FVY1GD1e5FxKmN08&security=tls&sni=worker3.hefil40378.workers.dev&type=ws#🇬🇧 Великобритания 1 AEZA GROUP LLC
+vless://fc8c97f4-2864-4ded-9c16-c0393c49831a@8.6.112.0:443?encryption=none&fp=firefox&path=/FVY1GD1e5FxKmN08?ed=2560&security=tls&sni=worker3.hefil40378.workers.dev&type=ws#🇬🇧 Великобритания 2 AEZA GROUP LLC
+vless://fc8c97f4-2864-4ded-9c16-c0393c49831a@154.197.64.252:443?ech=https://dns.digitalsize.net/dns-query&encryption=none&fp=firefox&path=/FVY1GD1e5FxKmN08?ed=2560&security=tls&sni=worker3.hefil40378.workers.dev&type=ws#🇬🇧 Великобритания 3 AEZA GROUP LLC
+vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@109.176.229.205:42141?encryption=none&fp=firefox&pbk=QBi7R2hjStEpGSPW87NJnMERKAFd9rmoSNBuRFTQxTs&security=reality&serviceName=iosgrpc&sid=fdb75e804acf0612&sni=mx-84c5cd.dobry.monster&type=grpc#🇬🇧 Великобритания 4 FREAKHOSTING LTD
+vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@109.176.229.205:55594?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=QBi7R2hjStEpGSPW87NJnMERKAFd9rmoSNBuRFTQxTs&security=reality&sid=fdb75e804acf0612&sni=mx-84c5cd.dobry.monster&type=tcp#🇬🇧 Великобритания 5 FREAKHOSTING LTD
+vless://a9ea61db-efad-000b-8ce8-4ebe138ca496@31.77.122.83:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ&security=reality&sid=dcb80b2936e64257&sni=cdn-gb.pixlora.org&type=tcp#🇬🇧 Великобритания 6 AntiDDoS Networks LTD
+vless://c1a453e0-aead-471c-83ed-f3dbe719a37f@50.7.154.83:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.mediasvyaz.cc&type=tcp#🇬🇧 Великобритания 7 FDCservers.net
+vless://4aa5d3f2-182b-49d1-a6e5-4d44cecc3e4b@193.58.179.196:443?encryption=none&fp=firefox&path=/checkout/step/Kyf3DzNTN8OY&security=tls&sni=klimat-rostov.pro&type=ws#🇬🇧 Великобритания 8 Packet Star Networks Limited

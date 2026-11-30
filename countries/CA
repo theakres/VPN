@@ -1,0 +1,13 @@
+#profile-update-interval: 1
+#profile-title: AkresVPN
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/AkresMC
+#profile-web-page-url: https://vpn.akres.fun
+#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQmtCw0L3QsNC00LA=
+vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@179.255.184.6:2096?encryption=none&fp=firefox&path=/assets/a2947e97eeba6d&security=tls&sni=static-ca3.vless.site&type=ws#🇨🇦 Канада 1 Cloudflare, Inc.
+vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@179.255.184.76:2096?encryption=none&fp=firefox&path=/assets/f2c990b3e6fa8e&security=tls&sni=static-ca4i.vless.site&type=ws#🇨🇦 Канада 2 Cloudflare, Inc.
+vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@179.255.184.6:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=o54iCVqW9l9D7Hz9cFaysT-hon633BI8jJicRBSxNC4&security=reality&sid=1e5dea3ae3cd72cb&sni=r-5ae081.dobry.monster&type=tcp#🇨🇦 Канада 3 Cloudflare, Inc.
+vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@179.255.184.27:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=euxdU384x5_UddyM6UE4RpVRsl9Z2xFhQ-mE1ydzhnQ&security=reality&sid=cc838404c247aa9a&sni=node-280d5d.dobry.monster&type=tcp#🇨🇦 Канада 4 Cloudflare, Inc.
+vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@179.255.184.76:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=3ZG8R_gveP3LZ1QVVXobdtiSXeib3EyFbflpQve9fwc&security=reality&sid=44831c5468e15724&sni=pop-9c0838.dobry.monster&type=tcp#🇨🇦 Канада 5 Cloudflare, Inc.
+vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@179.255.184.76:2053?encryption=none&fp=firefox&pbk=3ZG8R_gveP3LZ1QVVXobdtiSXeib3EyFbflpQve9fwc&security=reality&serviceName=iosgrpc&sid=44831c5468e15724&sni=pop-9c0838.dobry.monster&type=grpc#🇨🇦 Канада 6 Cloudflare, Inc.
+vless://a9ea61db-efad-001d-8ce8-4ebe138ca496@31.77.122.227:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ&security=reality&sid=dcb80b2936e64257&sni=cdn-ca.pixlora.org&type=tcp#🇨🇦 Канада 7 AntiDDoS Networks LTD

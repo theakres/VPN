@@ -1,0 +1,12 @@
+#profile-update-interval: 1
+#profile-title: AkresVPN
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/AkresMC
+#profile-web-page-url: https://vpn.akres.fun
+#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQmtCw0LfQsNGF0YHRgtCw0L0=
+vless://046a4ae6-1764-4694-b6d5-6ff7bcfc73a3@87.199.131.94:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=W-zf_ncm9sYALF5EqvUsxqTkYGdAw-tQczT2SqwVMGE&security=reality&sid=ff776ff77be48b88&sni=kurtaffe.kid0k.online&type=tcp#🇰🇿 Казахстан 1 PS Internet Company LLP
+vless://bcc79b7a-34e3-45ca-b01f-e58a632f25c0@80.247.207.195:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=AQvd3i3V4g-Im7Oaq4xKGxWszTSXZLgsPPtiIlN_kRk&security=reality&sid=01a71fb3926ba422&sni=kazanova.gorec.lol&type=tcp#🇰🇿 Казахстан 2 PS Internet Company LLP
+vless://4a898b68-24d5-45bf-9fc2-6f695dd57985@144.31.90.241:8445?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=32eua16pKE179lLHv-VNZGrX287qQFMXA3n0VgEzNTQ&security=reality&sid=b3a633bc754b648d&sni=portal.gifmems.com&type=tcp#🇰🇿 Казахстан 3 PS Internet Company LLP
+vless://a9ea61db-efad-0014-8ce8-4ebe138ca496@31.77.122.155:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ&security=reality&sid=dcb80b2936e64257&sni=cdn-kz.pixlora.org&type=tcp#🇰🇿 Казахстан 4 AntiDDoS Networks LTD
+vless://24d93028-ed3c-0002-9cf7-b10c0270c956@185.99.96.81:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=edgequote.comparecarprices.org&type=ws#🇰🇿 Казахстан 5 Fedinyak Sergey Vyacheslavovich
+vless://1fa534c5-5aab-48ef-92bc-0ce2ba192c08@194.31.159.90:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_p24twNlnUIdoSiWlNoxSlu95PfQAoLIrxKQU4IBsU4&security=reality&sid=abcd1234&sni=k1zv.voxicheck.com&type=tcp#🇰🇿 Казахстан 6 VK Tech Kazakhstan LLP

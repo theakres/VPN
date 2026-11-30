@@ -1,0 +1,9 @@
+#profile-update-interval: 1
+#profile-title: AkresVPN
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/AkresMC
+#profile-web-page-url: https://vpn.akres.fun
+#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQkNC70LHQsNC90LjRjw==
+vless://0beec9ba-b59c-506d-ab9f-6a408cbc8972@31.59.74.181:2443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=G4eNHGX_1QXsdr-GfxHBEscXmIYLncUW82i4FUFvY2k&security=reality&sid=70a75d07aa1d1c04&sni=tia.kunisosi.bid&type=tcp#🇦🇱 Албания 1 Host.al Shpk
+hysteria2://0beec9ba-b59c-506d-ab9f-6a408cbc8972@31.59.74.181:31443?sni=tia.kunisosi.bid#🇦🇱 Албания 2 Host.al Shpk
+vless://db07138e-c685-43ea-aac5-4f2c3e60bf81@157.228.66.13:443?encryption=none&fp=firefox&host=157.228.66.13&path=/al54x&pbk=SihjvNU8uywNF5WvYY7IFK21w2oBfaIsyJTYqgCVVHw&security=reality&sid=bc0fc64a2dcc5bbd&sni=top-fwz1.mail.ru&type=xhttp#🇦🇱 Албания 3 Edge Core FZE
