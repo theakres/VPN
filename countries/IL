@@ -1,8 +1,0 @@
-#profile-update-interval: 1
-#profile-title: AkresVPN
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
-#support-url: https://t.me/AkresMC
-#profile-web-page-url: https://vpn.akres.fun
-#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQmNC30YDQsNC40LvRjA==
-vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@170.168.12.48:2053?encryption=none&fp=firefox&pbk=IlFILvjY6CfrX07XU9VJB5RZOCFGmIdsi4HIGNMV20I&security=reality&serviceName=iosgrpc&sid=84d8119335f155b5&sni=gw-2806d2.dobry.monster&type=grpc#🇮🇱 Израиль 1 Cloudflare, Inc.
-vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@170.168.12.48:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=IlFILvjY6CfrX07XU9VJB5RZOCFGmIdsi4HIGNMV20I&security=reality&sid=84d8119335f155b5&sni=gw-2806d2.dobry.monster&type=tcp#🇮🇱 Израиль 2 Cloudflare, Inc.

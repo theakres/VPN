@@ -4,8 +4,7 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQoNC+0YHRgdC40Y8=
-vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@170.168.5.3:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uAXIEPl2WlQTEyq9ANH5xCEyWJzkYo25vRuKGrCL3xw&security=reality&sid=f64a891fde10d2a9&sni=gw-f8e568.dobry.monster&type=tcp#🇷🇺 Россия 1 Cloudflare, Inc.
-vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@170.168.5.2:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=wu_suiPQRITwyC4OaXfpquzTDzZebRKDT-i_CPT0GW4&security=reality&sid=794be3fc8b29fa4d&sni=gw-d018d3.dobry.monster&type=tcp#🇷🇺 Россия 2 Cloudflare, Inc.
-vless://a9ea61db-efad-0010-8ce8-4ebe138ca496@31.77.122.123:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=qkNv_vvEeHBlubDM154C1l05Wjyaj1k0l3qY911gUQQ&security=reality&sid=dcb80b2936e64257&sni=cdn-ru.pixlora.org&type=tcp#🇷🇺 Россия 3 AntiDDoS Networks LTD
-vless://a9ea61db-efad-48cd-8ce8-4ebe138ca496@146.19.128.149:8790?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=5PPcTPw3OOm7wP3I-7O2O7aSGHe163PV6COcyYXf3FU&security=reality&sid=4dfcb21821260224&sni=static-88634a.dobry.monster&type=tcp#🇷🇺 Россия 4 SERV.HOST GROUP LTD
-vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@185.244.163.140:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y&security=reality&sid=d04a832fdfb2bc11&sni=assets-ss-95.deep-aispb-analytics.com&type=tcp#🇷🇺 Россия 5 Serverio technologijos MB
+vless://42e7accd-8b78-4265-8ad9-79e6f60e9916@185.147.26.122:443?encryption=none&fp=firefox&host=ru1.cdnconnect.org&security=tls&sni=ru1.cdnconnect.org&type=ws#🇷🇺 Россия 1 KVIKTEL LLC
+vless://42e7accd-8b78-4265-8ad9-79e6f60e9916@185.147.26.120:443?encryption=none&fp=firefox&host=ru1.cdnconnect.org&security=tls&sni=ru1.cdnconnect.org&type=ws#🇷🇺 Россия 2 KVIKTEL LLC
+vless://50414e45-4c5f-5a45-5553-9c45f3fee7fb@103.116.7.10:2053?encryption=none&fp=firefox&host=dzzxiyeku44s.mahdihonarvar5.workers.dev&path=/stream/PANEL_ZEUS/9c45f3fee7fb&security=tls&sni=dzzxiyeku44s.mahdihonarvar5.workers.dev&type=ws#🇷🇺 Россия 3 Cloudflare, Inc.
+vless://b8bc7065-dc18-4a1a-a376-e7385012cce9@185.244.163.140:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=eeycGAotJ5KLZyv7lvWCl9iUcb1-nP51LieIRPRqs0Y&security=reality&sid=d04a832fdfb2bc11&sni=assets-ss-95.deep-aispb-analytics.com&type=tcp#🇷🇺 Россия 4 Serverio technologijos MB
