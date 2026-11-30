@@ -5,6 +5,5 @@
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQktC10LvQuNC60L7QsdGA0LjRgtCw0L3QuNGP
 vless://6f1ac2ee-4382-4869-9049-1a07e3bdc3dd@31.76.39.214:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=uNL3_EHXan1xpM4dOZDPN46p0hKl33r1KFKXeLkNUzQ&security=reality&sid=33d8d13bbf075eda&sni=ldepta.shhgang.top&type=tcp#🇬🇧 Великобритания 1 Akenai Products LTD
-vless://62080d8b-c0b1-48c6-81fa-0cede9359f31@31.77.84.217:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=CMkW1axrhEXoiJ6anMz9XEjlfqlAtEZya7L0b5ZPMyw&security=reality&sid=07ddc43269d197c0&sni=review7-100f1a388c65ac.rambler.ru&type=tcp#🇬🇧 Великобритания 2 Datacamp Limited
-vless://8b0c3344-c032-4035-bb23-bee933a68fa9@198.16.105.248:443?encryption=none&fp=firefox&pbk=HwLVOusE-InMyN-bntsofMzIFZblLs4EOk9QZJuYhVs&security=reality&serviceName=gs&sid=8035a4abee6c837c&sni=5169a8694921.j.cloudfront.hls.ttvnw.net&type=grpc#🇬🇧 Великобритания 3 FDCservers.net
-hysteria2://55f3f429-0b7d-489e-b2c4-3a735ac5a405@37.18.15.116:5555?sni=wl11.white-dns.cloud#🇬🇧 Великобритания 4 Packet Star Networks Limited
+vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.182.46:443?encryption=none&fp=firefox&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=h20.smart-life.agency&type=grpc#🇬🇧 Великобритания 2 OVH SAS
+hysteria2://55f3f429-0b7d-489e-b2c4-3a735ac5a405@37.18.15.116:5555?sni=wl11.white-dns.cloud#🇬🇧 Великобритания 3 Packet Star Networks Limited
