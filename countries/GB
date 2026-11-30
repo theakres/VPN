@@ -4,7 +4,7 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQktC10LvQuNC60L7QsdGA0LjRgtCw0L3QuNGP
-vless://f863bc2a-daf7-4c9c-8070-b780ddbaddcb@185.18.250.2:443?encryption=none&fp=firefox&host=worker2.peramip455.workers.dev&path=/6q9UJmS2CckAEFb1&security=tls&sni=worker2.peramip455.workers.dev&type=ws#🇬🇧 Великобритания 1 AEZA GROUP LLC
-vless://c1a453e0-aead-471c-83ed-f3dbe719a37f@50.7.154.83:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.mediasvyaz.cc&type=tcp#🇬🇧 Великобритания 2 FDCservers.net
-vless://0201af77-da3f-4aea-95e1-d35c98ec1b21@208.103.161.2:2087?encryption=none&fp=firefox&security=tls&sni=rayAn03-9wwNe2e6-v1.raYan-03.worKers.dEV&type=ws#🇬🇧 Великобритания 3 Iomart Managed Services Limited
+vless://8fe5ce0e-ccb9-45f6-a803-eb7e82176283@92.42.207.148:443?encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&fp=firefox&host=media.woice.top&path=/api/v2/socket&security=tls&sni=media.woice.top&type=xhttp#🇬🇧 Великобритания 1 AEZA GROUP LLC
+vless://8fe5ce0e-ccb9-45f6-a803-eb7e82176283@5.57.39.162:443?encryption=none&extra={"mode":"auto","xPaddingBytes":"100-1000"}&fp=firefox&host=metrics.woice.top&path=/api/v2/socket&security=tls&sni=metrics.woice.top&type=xhttp#🇬🇧 Великобритания 2 AEZA GROUP LLC
+vless://c1a453e0-aead-471c-83ed-f3dbe719a37f@50.7.154.83:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.mediasvyaz.cc&type=tcp#🇬🇧 Великобритания 3 FDCservers.net
 vless://88f585f6-3005-4438-a867-3890d3e500c7@45.142.208.38:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=TygIzE94tmrq4Rk4LRXpRrPO5Sde9QRymWlu1CNKs3M&security=reality&sid=7dba1f7e&sni=ru8.fghy27.top&type=tcp#🇬🇧 Великобритания 4 WHG Hosting Services Ltd
