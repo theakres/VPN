@@ -4,7 +4,5 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQp9C10YXQuNGP
-vless://5511fe8d-1cff-4dce-80fb-4fcade27bf37@48.103.175.158:8443?encryption=none&fp=firefox&path=/login&pbk=ffCdS-v9b7dpu2GAc_vXxwSG1xYYw4v2HXTyNQ-DcxU&security=reality&sid=ecd3c160d9d3a083&sni=optim.tildacdn.pub&type=xhttp#🇨🇿 Чехия 1 Host-Telecom.com s.r.o.
-vless://5511fe8d-1cff-4dce-80fb-4fcade27bf37@48.103.175.158:9443?encryption=none&fp=firefox&pbk=Ta3SDP1NaBOpVn5wf2SsCh6cOCmTI_0abn5TnzymCxg&security=reality&serviceName=login&sid=ecd3c160d9d3a083&sni=optim.tildacdn.pub&type=grpc#🇨🇿 Чехия 2 Host-Telecom.com s.r.o.
-vless://62080d8b-c0b1-48c6-81fa-0cede9359f31@31.77.84.88:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=CMkW1axrhEXoiJ6anMz9XEjlfqlAtEZya7L0b5ZPMyw&security=reality&sid=dc124373ff9327cf&sni=cache8-1329ec15171f45.rbc.ru&type=tcp#🇨🇿 Чехия 3 Datacamp Limited
-vless://870bc343-f5a3-4290-84ca-6ae494cc466b@177.3.253.15:443?encryption=none&fp=firefox&host=cz-play.core-multiplayer.com&path=/fox-cz1/&pbk=xy8j611VIG33QjdrQ-kgSS6f8Awth5WnFoHd5kPIPlg&security=reality&sid=fbdcfbd14c802f76&sni=cz-play.core-multiplayer.com&type=xhttp#🇨🇿 Чехия 4 Oleksandr Karpovych
+vless://62080d8b-c0b1-48c6-81fa-0cede9359f31@31.77.84.88:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=CMkW1axrhEXoiJ6anMz9XEjlfqlAtEZya7L0b5ZPMyw&security=reality&sid=dc124373ff9327cf&sni=cache8-1329ec15171f45.rbc.ru&type=tcp#🇨🇿 Чехия 1 Datacamp Limited
+vless://870bc343-f5a3-4290-84ca-6ae494cc466b@177.3.253.15:443?encryption=none&fp=firefox&host=cz-play.core-multiplayer.com&path=/fox-cz1/&pbk=xy8j611VIG33QjdrQ-kgSS6f8Awth5WnFoHd5kPIPlg&security=reality&sid=fbdcfbd14c802f76&sni=cz-play.core-multiplayer.com&type=xhttp#🇨🇿 Чехия 2 Oleksandr Karpovych

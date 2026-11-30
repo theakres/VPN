@@ -4,6 +4,9 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQrdGB0YLQvtC90LjRjw==
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.171:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇪🇪 Эстония 1 Orion Network Limited
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.178:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇪🇪 Эстония 2 Orion Network Limited
-hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@94.183.170.54:443?sni=w2y31bt.codyone.ru#🇪🇪 Эстония 3 ETERNITY NETWORKS LLC
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.186:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇪🇪 Эстония 1 Orion Network Limited
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.171:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇪🇪 Эстония 2 Orion Network Limited
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.178:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇪🇪 Эстония 3 Orion Network Limited
+vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@79.182.58.170:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=PrRVlkkbXfTg7j4AzXrdVvkrqqKL7K3CLTRc27Jmrws&security=reality&sid=95c9f24dd9ad36d3&sni=c46805t.ee3.h1clayd.click&type=tcp#🇪🇪 Эстония 4 ASTRA NETWORKS LTD
+hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@94.183.170.54:443?sni=w2y31bt.codyone.ru#🇪🇪 Эстония 5 ETERNITY NETWORKS LLC
+vless://027db9ca-d060-4148-9a36-33e1c0bf5267@87.228.92.119:443?encryption=none&fp=firefox&pbk=9fD4H5bquABQ67_g6TsKmMY_dZSFBlsoYasDEjSP0Wc&security=reality&serviceName=977d41a99d4c&sid=b1860ada50efdc71&sni=5d3d2ag.ee5.h1clayd.shop&type=grpc#🇪🇪 Эстония 6 HOSTSLIM OU

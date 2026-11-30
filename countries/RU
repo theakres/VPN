@@ -4,7 +4,8 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQoNC+0YHRgdC40Y8=
-vless://11f09daa-9895-49a3-b296-f2c636fa0c11@82.148.242.139:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=f6KuMB4JsKFOpDR3Fv-3F2x6PsKZD7mO7AeC8hk_IyA&security=reality&sid=abac&sni=run.troyinc.tech&type=tcp#🇷🇺 Россия 1 AEZA GROUP LLC
-vless://11f09daa-9895-49a3-b296-f2c636fa0c11@178.20.208.174:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg&security=reality&sid=abaa&sni=api.troyinc.tech&type=tcp#🇷🇺 Россия 2 AEZA GROUP LLC
-vless://b247d9fc-188a-4d45-86e4-8bc76b5e732b@83.141.70.102:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA&security=reality&sid=caee11cf164c6e6a&sni=ru1.cloudgran.net&type=tcp#🇷🇺 Россия 3 NetCrafters OU
-vless://bc674dd1-a012-4e15-b0aa-08dc09999837@138.124.98.244:8446?encryption=none&fp=firefox&security=tls&serviceName=arma2ra-grpc&sni=arma2ra.ru&type=grpc#🇷🇺 Россия 4 PrefixLabs DOO
+vless://11f09daa-9895-49a3-b296-f2c636fa0c11@178.20.208.174:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg&security=reality&sid=abaa&sni=api.troyinc.tech&type=tcp#🇷🇺 Россия 1 AEZA GROUP LLC
+vless://11f09daa-9895-49a3-b296-f2c636fa0c11@82.148.242.139:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=f6KuMB4JsKFOpDR3Fv-3F2x6PsKZD7mO7AeC8hk_IyA&security=reality&sid=abac&sni=run.troyinc.tech&type=tcp#🇷🇺 Россия 2 AEZA GROUP LLC
+vless://1451682e-13cd-472c-9cda-36d75f0a4506@213.171.7.251:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_R7n8YpQYZ8RwTQ9RA2k9dWRS5UfxY-KwzHbDB_heFo&security=reality&sid=f2f916eb0ae89aba&sni=pkn.poka-poka.xyz&type=tcp#🇷🇺 Россия 3 JSC TIMEWEB
+vless://b247d9fc-188a-4d45-86e4-8bc76b5e732b@83.141.70.102:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA&security=reality&sid=caee11cf164c6e6a&sni=ru1.cloudgran.net&type=tcp#🇷🇺 Россия 4 NetCrafters OU
+vless://bc674dd1-a012-4e15-b0aa-08dc09999837@138.124.98.244:8446?encryption=none&fp=firefox&security=tls&serviceName=arma2ra-grpc&sni=arma2ra.ru&type=grpc#🇷🇺 Россия 5 PrefixLabs DOO
