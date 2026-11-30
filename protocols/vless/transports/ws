@@ -4,14 +4,13 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiBWTEVTUyA+IFdlYlNvY2tldA==
-vless://c9b1161c-d30c-0002-821e-9e42942b45db@91.219.23.76:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=cataloguebroker.comparecarprices.org&type=ws#🇰🇿 Казахстан 1 Fedinyak Sergey Vyacheslavovich
-vless://a3428174-cb4b-0002-98de-2ec5360cde6f@185.161.251.136:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=agendatree.nemoi-self.co.uk&type=ws#🇰🇿 Казахстан 2 Fedinyak Sergey Vyacheslavovich
-vless://cc2332ab-4470-0002-9ca9-72d743b4b961@185.99.96.81:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=edgequote.comparecarprices.org&type=ws#🇰🇿 Казахстан 3 Fedinyak Sergey Vyacheslavovich
-vless://3b97a1fb-c3c3-0002-82bf-0fb60af4f50e@185.99.96.81:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=edgequote.comparecarprices.org&type=ws#🇰🇿 Казахстан 4 Fedinyak Sergey Vyacheslavovich
-vless://179b1898-1662-4085-907c-8717de536f2b@159.195.201.188:443?encryption=none&fp=firefox&host=xray-vless-179b-farham4377.xhostd.app&path=/vless&security=tls&sni=xray-vless-179b-farham4377.xhostd.app&type=ws#🇦🇹 Австрия 1 netcup GmbH
-vless://179b1898-1662-4085-907c-8717de536f2b@152.53.173.152:443?encryption=none&fp=firefox&host=xray-vless-179b-farham4377.xhostd.app&path=/vless&security=tls&sni=xray-vless-179b-farham4377.xhostd.app&type=ws#🇦🇹 Австрия 2 netcup GmbH
-vless://179b1898-1662-4085-907c-8717de536f2b@194.163.138.137:443?encryption=none&fp=firefox&host=xray-vless-179b-farham4377.xhostd.app&path=/vless&security=tls&sni=xray-vless-179b-farham4377.xhostd.app&type=ws#🇦🇹 Австрия 3 netcup GmbH
-vless://85432578-96fd-4613-a255-e235a81cc94b@185.159.155.5:443?encryption=mlkem768x25519plus.random.0rtt.vAtM0458iIYnMzkZ2R2OFhFMwA8MV3Lxa438aJVLd04&fp=firefox&security=tls&sni=files.hyzb.ir&type=ws#🇳🇱 Нидерланды 1 Akamai Technologies, Inc.
-vless://12582165-5beb-49b2-bab5-d3160cb2bc43@135.126.12.79:443?encryption=none&fp=firefox&path=/ws&security=tls&sni=netherlands.please-ne-bante.site&type=ws#🇳🇱 Нидерланды 2 ExpressHost Ltd
+vless://a3428174-cb4b-0002-98de-2ec5360cde6f@185.161.251.136:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=agendatree.nemoi-self.co.uk&type=ws#🇰🇿 Казахстан 1 Fedinyak Sergey Vyacheslavovich
+vless://cc2332ab-4470-0002-9ca9-72d743b4b961@185.99.96.81:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=edgequote.comparecarprices.org&type=ws#🇰🇿 Казахстан 2 Fedinyak Sergey Vyacheslavovich
+vless://3b97a1fb-c3c3-0002-82bf-0fb60af4f50e@185.99.96.81:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=edgequote.comparecarprices.org&type=ws#🇰🇿 Казахстан 3 Fedinyak Sergey Vyacheslavovich
+vless://12582165-5beb-49b2-bab5-d3160cb2bc43@135.126.12.79:443?encryption=none&fp=firefox&path=/ws&security=tls&sni=netherlands.please-ne-bante.site&type=ws#🇳🇱 Нидерланды 1 ExpressHost Ltd
+vless://829550b4-590f-4394-a72e-18028629a1fb@135.126.12.79:443?encryption=none&fp=firefox&path=/ws&security=tls&sni=netherlands.please-ne-bante.site&type=ws#🇳🇱 Нидерланды 2 ExpressHost Ltd
+vless://0978855e-f8fd-4a62-8781-ff3ec2fd9ed6@135.126.12.79:443?encryption=none&fp=firefox&path=/ws&security=tls&sni=netherlands.please-ne-bante.site&type=ws#🇳🇱 Нидерланды 3 ExpressHost Ltd
+vless://179b1898-1662-4085-907c-8717de536f2b@159.195.201.188:443?encryption=none&fp=firefox&host=xray-vless-179b-farham4377.xhostd.app&path=/vless&security=tls&sni=xray-vless-179b-farham4377.xhostd.app&type=ws#🇦🇹 Австрия netcup GmbH
 vless://4b4c75c8-d676-5215-e937-512446a5638b@104.16.142.237:2053?encryption=none&fp=firefox&host=demsnp.welnax.ir&path=/d0420e4972&security=tls&sni=demsnp.welnax.ir&type=ws#🇩🇪 Германия YottaSrc
-vless://d1705092-69ca-48bb-94bd-d8d53eab8cd4@170.114.45.6:443?encryption=none&fp=firefox&host=googleapis.hmacreation.eu.cc&security=tls&sni=googleapis.hmacreation.eu.cc&type=ws#🇸🇬 Сингапур Akamai Technologies, Inc.
+vless://f479626c-626e-40e0-8ebf-16313978d813@172.64.145.202:2087?encryption=none&fp=firefox&host=vipus752877.hongaiedu.cn&path=/1UinJHIBUp5Bd1go743hXBRGkAMryf&security=tls&sni=vipus752877.hongaiedu.cn&type=ws#🇺🇸 США Amazon.com, Inc.
+vless://a3428174-cb4b-4b7f-98de-2ec5360cde6f@85.192.49.215:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=shieldmarket.cleanfoodshop.org&type=ws#🇫🇮 Финляндия H2NEXUS CLOUD SERVICES - FZCO
