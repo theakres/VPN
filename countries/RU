@@ -1,0 +1,8 @@
+#profile-update-interval: 1
+#profile-title: AkresVPN
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/AkresMC
+#profile-web-page-url: https://vpn.akres.fun
+#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQoNC+0YHRgdC40Y8=
+vless://b519aa40-4584-4cc9-8373-8ff5182fd0ab@189.74.116.13:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.mediatropa.cc&type=tcp#🇷🇺 Россия 1 Khachatryan Armen Martirosovich
+hysteria2://b519aa40-4584-4cc9-8373-8ff5182fd0ab@189.74.114.23:54183?sni=outh.yandex-cloud.org#🇷🇺 Россия 2 Khachatryan Armen Martirosovich

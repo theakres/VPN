@@ -4,9 +4,10 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiBWTEVTUyA+IFdlYlNvY2tldA==
-vless://e88ef799-88ad-44ea-bc09-2f565553476a@216.58.201.10:443?encryption=none&fp=firefox&host=vpn-de-rfvngrbwnq-ey.a.run.app&security=tls&sni=google.tm&type=ws#🇩🇪 Германия 1 Hetzner Online GmbH
-vless://e7678bcb-be0c-4275-aa1d-6298324a003e@185.18.250.2:443?encryption=none&fp=firefox&host=worker3.cidayo573832.workers.dev&path=/ZSwEHuFy9lC7zgDp?ed=2560&security=tls&sni=worker3.cidayo573832.workers.dev&type=ws#🇩🇪 Германия 2 Hetzner Online GmbH
-vless://da252e28-741d-41d5-b6c6-c0a515962173@198.202.211.1:2096?encryption=none&fp=firefox&host=Zyx4stGz71g3Etl.zuGa36JZvs.woRKers.dEV&path=/eyJqdW5rIjoidUJSNEdPeWpZQWwwcyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=&security=tls&sni=Zyx4stGz71g3Etl.zuGa36JZvs.woRKers.dEV&type=ws#🇩🇪 Германия 3 Amazon.com, Inc.
-vless://eec8c543-2a7c-4545-a027-1947d8c220cb@13.143.141.74:15443?encryption=none&fp=firefox&path=/images&security=tls&sni=eh-ger2.country-tools.net&type=ws#🇩🇪 Германия 4 Cloudflare, Inc.
-vless://3b97a1fb-c3c3-4652-82bf-0fb60af4f50e@45.144.53.129:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=westremote.bezl-self.co.uk&type=ws#🇫🇮 Финляндия H2NEXUS CLOUD SERVICES - FZCO
+vless://eec8c543-2a7c-4545-a027-1947d8c220cb@13.143.141.74:15443?encryption=none&fp=firefox&path=/images&security=tls&sni=eh-ger2.country-tools.net&type=ws#🇩🇪 Германия 1 Cloudflare, Inc.
+vless://da252e28-741d-41d5-b6c6-c0a515962173@198.202.211.1:2096?encryption=none&fp=firefox&host=Zyx4stGz71g3Etl.zuGa36JZvs.woRKers.dEV&path=/eyJqdW5rIjoidUJSNEdPeWpZQWwwcyIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=&security=tls&sni=Zyx4stGz71g3Etl.zuGa36JZvs.woRKers.dEV&type=ws#🇩🇪 Германия 2 dataforest GmbH
+vless://978d2a58-bd01-4b61-b953-dc8e66728460@91.107.182.189:993?encryption=none&fp=firefox&host=hw8.iranichergh.com.&security=tls&sni=hw8.iranichergh.com.&type=ws#🇩🇪 Германия 3 Hetzner Online GmbH
+vless://a3f9c1d4-8b2e-4f6a-9d1c-5e7a2b8f0c43@109.224.230.174:443?encryption=none&fp=firefox&host=xray-acatww.cranl.net&path=/vless&security=tls&sni=xray-acatww.cranl.net&type=ws#🇩🇪 Германия 4 ScaleBit Technologies, L.L.C.
+vless://a2fe6247-e0af-33e4-ffc8-32102454c573@109.123.227.30:443?encryption=none&fp=firefox&host=xray-e2vfrajc-workspace-obdg27.cloady.io&path=/a1d5764573bf8925&security=tls&sni=xray-e2vfrajc-workspace-obdg27.cloady.io&type=ws#🇦🇺 Австралия Contabo Asia Private Limited
+vless://04716e85-9051-f320-8d18-a6e4396b80ac@209.126.77.206:443?encryption=none&fp=firefox&host=xray-fqer2v7f-workspace-v5kuc1.cloady.io&path=/ffeb22b7540ede98&security=tls&sni=xray-fqer2v7f-workspace-v5kuc1.cloady.io&type=ws#🇺🇸 США Contabo Inc.
 vless://e88ef799-88ad-44ea-bc09-2f565553476a@172.253.152.166:443?encryption=none&fp=firefox&host=vpn-fr-rfvngrbwnq-od.a.run.app&security=tls&sni=www.google.tm&type=ws#🇫🇷 Франция OVH SAS
