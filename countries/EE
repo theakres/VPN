@@ -4,12 +4,9 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQrdGB0YLQvtC90LjRjw==
-vless://cc7e05d4-33de-4fc5-862b-391484e5ae28@79.182.58.170:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=PrRVlkkbXfTg7j4AzXrdVvkrqqKL7K3CLTRc27Jmrws&security=reality&sid=95c9f24dd9ad36d3&sni=c46805t.ee3.h1clayd.click&type=tcp#🇪🇪 Эстония 1 ASTRA NETWORKS LTD
-vless://89424034-d8de-4173-98b6-ef0a85b8c98f@79.182.58.170:443?encryption=none&fp=firefox&path=/bf634255adff&pbk=9l4exsUYa3lPJExkcVI7LtnkoT5prO6i7rtooEDqvCk&security=reality&sid=db92fc46b536cebb&sni=8421f8x.ee3.h1clayd.click&type=xhttp#🇪🇪 Эстония 2 ASTRA NETWORKS LTD
-vless://89424034-d8de-4173-98b6-ef0a85b8c98f@79.182.58.170:443?encryption=none&fp=firefox&pbk=jhZDLhoPCz_XIvaONrfL9MpqRNbRfhHUKzaW3fKk5W4&security=reality&sid=1d09b10dadc05748&sni=984dfbt.ee3.h1clayd.click&type=tcp#🇪🇪 Эстония 3 ASTRA NETWORKS LTD
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.187:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇪🇪 Эстония 4 Orion Network Limited
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.171:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇪🇪 Эстония 5 Orion Network Limited
-vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.178:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇪🇪 Эстония 6 Orion Network Limited
-hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@94.183.170.54:443?sni=w2y31bt.codyone.ru#🇪🇪 Эстония 7 ETERNITY NETWORKS LLC
-vless://36e6254c-f007-4bcd-a0ea-5bb9ba6d3e41@31.56.187.190:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=_hvd47UytqRrbVTiFFe2vwvWgeg4visStJQpj9xcGjM&security=reality&sid=681c5f389bb35191&sni=wifi16.jzxc.digital&type=tcp#🇪🇪 Эстония 8 ExpressHost Ltd
-vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@185.155.55.50:8443?encryption=none&fp=firefox&pbk=ApMfbcEyBOve6DxXoBNVu3bCCzQ7XCEYB4ummsDtTBE&security=reality&sid=661766b2bcef440a&sni=ee-nf.reddotcorp.org&type=tcp#🇪🇪 Эстония 9 RJ Network OU
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.178:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇪🇪 Эстония 1 Orion Network Limited
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.187:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇪🇪 Эстония 2 Orion Network Limited
+vless://f121ffc8-f6dc-4728-a871-a05e3f9cf8c5@165.231.157.171:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=usr-6b09ce88-api-v3.alcors.net&type=tcp#🇪🇪 Эстония 3 Orion Network Limited
+vless://89424034-d8de-4173-98b6-ef0a85b8c98f@79.182.58.170:443?encryption=none&fp=firefox&pbk=Dp-CkJEX7LdxCu4A2YZoYMky4DW2IaVb7xf59JzW-xk&security=reality&serviceName=c202f45df63d&sid=387cae96238a0ff2&sni=0ae841g.ee3.h1clayd.click&type=grpc#🇪🇪 Эстония 4 ASTRA NETWORKS LTD
+hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@94.183.170.54:443?sni=w2y31bt.codyone.ru#🇪🇪 Эстония 5 ETERNITY NETWORKS LLC
+vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@185.155.55.50:8443?encryption=none&fp=firefox&pbk=ApMfbcEyBOve6DxXoBNVu3bCCzQ7XCEYB4ummsDtTBE&security=reality&sid=661766b2bcef440a&sni=ee-nf.reddotcorp.org&type=tcp#🇪🇪 Эстония 6 RJ Network OU

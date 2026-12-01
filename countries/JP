@@ -1,8 +1,0 @@
-#profile-update-interval: 1
-#profile-title: AkresVPN
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
-#support-url: https://t.me/AkresMC
-#profile-web-page-url: https://vpn.akres.fun
-#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQr9C/0L7QvdC40Y8=
-vless://49d736fa-0c92-451a-9743-547a0a067cbd@31.77.29.135:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=UuA33EiEoTdxubvPq8XaUjJ419y1CFfNguw3MTcLKl0&security=reality&sid=d6a1f5b2&sni=media.eurostaticfiles.shop&type=tcp#🇯🇵 Япония 1 Akenai Products LTD
-vless://8344360f-0349-4784-a19f-33fd92e89389@172.64.80.1:443?encryption=none&fp=firefox&security=tls&serviceName=v3-direct&sni=sync.2ml.bid&type=grpc#🇯🇵 Япония 2 Oracle Corporation
