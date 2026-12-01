@@ -1,0 +1,9 @@
+#profile-update-interval: 1
+#profile-title: AkresVPN
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/AkresMC
+#profile-web-page-url: https://vpn.akres.fun
+#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQoNGD0LzRi9C90LjRjw==
+vless://aec51c1d-4f3c-480f-82a7-34daad8361b5@193.26.115.75:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=wtQ7nhRvDdIS64TTzPAu6ilX18o_hE44h-zZRVWQPmg&security=reality&sid=60dd086656ec1388&sni=rdpbh.serv-vless.ru&type=tcp#🇷🇴 Румыния 1 1337 Services GmbH
+vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@81.180.93.75:858?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=pkXw-bIo_cCG58wzJX_U2IDxnLnrevJk3Zdo4ft2eTE&security=reality&sid=b25fad35f7a026d8&sni=mobile.telekom.ro&type=tcp#🇷🇴 Румыния 2 ALEXHOST S.R.L.
+vless://aa73bd9e-cb2b-42e8-83af-d8fadb0f0a3b@89.144.3.5:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=rom.greatecloud.com&type=tcp#🇷🇴 Румыния 3 NETGRID HOST LTD

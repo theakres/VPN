@@ -4,5 +4,7 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQqNCy0LXQudGG0LDRgNC40Y8=
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?encryption=none&fp=firefox&path=/958588e311e6&pbk=KsGVSj0SERucXqAqKbxFRIv5qioIhW5tCE33Bra2eQE&security=reality&sid=c898929c408fec52&sni=e3b2d8x.ch1.h1clayd.click&type=xhttp#🇨🇭 Швейцария 1 Private Layer INC
-vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@83.171.241.148:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=kAfKLqqj_z-eC7IuDGnXxwnWTtYoGlgOEjuC7efcCnA&security=reality&sid=72e12fcf01e0bd79&sni=da5d47t.ch5.h1clayd.click&type=tcp#🇨🇭 Швейцария 2 Private Layer INC
+vless://891f0db1-7a8c-40b5-9c47-39f540e12c64@89.169.55.228:443?encryption=none&fp=firefox&pbk=ndzG-2RYd6SzaNQwok_pua1ZRvHooxdrXXF7x2cEoWs&security=reality&sid=ae8143e4b336a2cf&sni=db55a1t.ch3.h1clayd.click&type=tcp#🇨🇭 Швейцария 1 Private Layer INC
+vless://18c0d157-7601-45b6-8a7b-d5211a993cb5@94.26.35.79:443?encryption=none&fp=firefox&pbk=DEYF8K7xYygXqkfF8ujs7Zt5TZTYPMJYivwMXd8KtQ8&security=reality&sid=7fa95cc373bf4f55&sni=2e84a5t.ch5.h1clayd.click&type=tcp#🇨🇭 Швейцария 2 Private Layer INC
+vless://18c0d157-7601-45b6-8a7b-d5211a993cb5@94.26.35.79:443?encryption=none&fp=firefox&pbk=nm5NFxDlm2Z_nKCKnoPBvwQO3fbsue5etHncamPdCCQ&security=reality&serviceName=fdb2cb9b4c58&sid=414f4cc0a95d0268&sni=3c40f5g.ch5.h1clayd.click&type=grpc#🇨🇭 Швейцария 3 Private Layer INC
+vless://ce7a74f9-5f0c-401a-85e8-609400e84919@201.8.81.60:2053?encryption=none&fp=firefox&pbk=4ph4kuU6dETucB0GrJQdNYjpDz2V-q0x5OHJ_lYwuzo&security=reality&serviceName=rtgrpc&sid=0991bbfa02923696&sni=ch.raytun.xyz&type=grpc#🇨🇭 Швейцария 4 ASTRA NETWORKS LTD
