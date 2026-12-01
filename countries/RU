@@ -4,6 +4,5 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQoNC+0YHRgdC40Y8=
-vless://b247d9fc-188a-4d45-86e4-8bc76b5e732b@83.141.70.102:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=VpN3_lWVgQvtLOgSfnV90HJNfHuEp8-kpcLlcWfcWxA&security=reality&sid=caee11cf164c6e6a&sni=ru1.cloudgran.net&type=tcp#🇷🇺 Россия 1 AEZA GROUP LLC
-vless://11f09daa-9895-49a3-b296-f2c636fa0c11@178.20.208.174:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg&security=reality&sid=abaa&sni=api.troyinc.tech&type=tcp#🇷🇺 Россия 2 AEZA GROUP LLC
-vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@8.39.125.124:2053?encryption=none&fp=firefox&host=alireza48596.pages.dev&security=tls&sni=alireza48596.pages.dev&type=ws#🇷🇺 Россия 3 Cloudflare, Inc.
+vless://11f09daa-9895-49a3-b296-f2c636fa0c11@178.20.208.174:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=HAa7kh5Q2fGd79w4-RwvDRWvEpDZlXkCCE_ZicLwMWg&security=reality&sid=abaa&sni=api.troyinc.tech&type=tcp#🇷🇺 Россия 1 AEZA GROUP LLC
+vless://bc674dd1-a012-4e15-b0aa-08dc09999837@138.124.98.244:8446?encryption=none&fp=firefox&security=tls&serviceName=arma2ra-grpc&sni=arma2ra.ru&type=grpc#🇷🇺 Россия 2 PrefixLabs DOO
