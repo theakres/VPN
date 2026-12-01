@@ -4,6 +4,5 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQpNGA0LDQvdGG0LjRjw==
-vless://081fa8c0-724c-4b0a-aa76-6380ec91b387@82.202.179.113:443?encryption=none&fp=firefox&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=h5.smart-life.agency&type=grpc#🇫🇷 Франция 1 OVH SAS
-vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.183.4:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=N1QBB-CAUDTDUnmAqXUY7MM82bCXPsgka6zlFzBGaTQ&security=reality&sni=smart-api01.burevestnik.io&type=tcp#🇫🇷 Франция 2 OVH SAS
-vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@95.133.247.20:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=dJqaQL_kSl2DFR7Dx3igZXhPuw1uW9d7XejtyYSvkGg&security=reality&sid=aaa2ba7d45c12957&sni=fr.atlanta-api.com&type=tcp#🇫🇷 Франция 3 INTERKVM HOST SRL
+vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@95.133.247.20:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=dJqaQL_kSl2DFR7Dx3igZXhPuw1uW9d7XejtyYSvkGg&security=reality&sid=aaa2ba7d45c12957&sni=fr.atlanta-api.com&type=tcp#🇫🇷 Франция 1 INTERKVM HOST SRL
+vless://081fa8c0-724c-4b0a-aa76-6380ec91b387@82.202.179.113:443?encryption=none&fp=firefox&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=h5.smart-life.agency&type=grpc#🇫🇷 Франция 2 OVH SAS

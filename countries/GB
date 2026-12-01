@@ -4,4 +4,7 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQktC10LvQuNC60L7QsdGA0LjRgtCw0L3QuNGP
-vless://b398ddde-edd8-4ba9-a218-eebd136913ad@208.103.161.2:2083?encryption=none&fp=firefox&security=tls&sni=ZGqHW1lxrVKVdFe0t.17ys7jQ251.woRKeRs.DEV&type=ws#🇬🇧 Великобритания AEZA GROUP LLC
+vless://73bec071-8d42-4294-a453-de168627649b@201.58.133.78:443?encryption=none&fp=firefox&pbk=zYNnGVEkMFCUR_9NcYeaXfm9A_L-PP6iG2sIIST6S0M&security=reality&sid=1ed136481e0ede74&sni=127.0.0.1&type=tcp#🇬🇧 Великобритания 1 GSL Networks Pty LTD
+vless://e8b7abeb-98d4-44b6-ba91-3adae6086108@201.58.133.78:443?encryption=none&fp=firefox&pbk=zYNnGVEkMFCUR_9NcYeaXfm9A_L-PP6iG2sIIST6S0M&security=reality&sid=1ed136481e0ede74&sni=eu121.cdn77.icu&type=tcp#🇬🇧 Великобритания 2 GSL Networks Pty LTD
+vless://861803b2-670c-452a-91e9-8a2b193b7d48@50.7.154.83:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.mediasvyaz.cc&type=tcp#🇬🇧 Великобритания 3 FDCservers.net
+vless://59c583be-e58b-4ca7-8fd3-23312c3ddf21@82.202.182.46:443?encryption=none&fp=firefox&pbk=1A9loATtqTbKfErpj24clMebWdbmBRDgUIADwtlvtAw&security=reality&serviceName=google.storage.v2.Storage&sid=70c20a2f5a7d542e&sni=h20.smart-life.agency&type=grpc#🇬🇧 Великобритания 4 OVH SAS

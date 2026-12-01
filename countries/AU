@@ -1,0 +1,7 @@
+#profile-update-interval: 1
+#profile-title: AkresVPN
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/AkresMC
+#profile-web-page-url: https://vpn.akres.fun
+#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQkNCy0YHRgtGA0LDQu9C40Y8=
+vless://218030c2-3b20-4f7c-9d3f-5def9a5658b2@192.46.221.111:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=KsWT3Rd2wNL5pXgwXivwtbqyMqUtMuSuzmJDkKtTyG0&security=reality&sid=4ceb7e6453c7831f&sni=amp-api-edge.apps.apple.com&type=tcp#🇦🇺 Австралия Akamai Technologies, Inc.
