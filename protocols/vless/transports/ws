@@ -4,22 +4,8 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiBWTEVTUyA+IFdlYlNvY2tldA==
-vless://4a29f1a9-34d0-45a6-b13d-2d4fa5d203e6@160.5.218.12:8443?encryption=none&fp=firefox&path=/edge/v1/connect&security=tls&sni=vk109-edge.maxleshax.icu&type=ws#🇩🇪 Германия 1 dataforest GmbH
-vless://4a29f1a9-34d0-45a6-b13d-2d4fa5d203e6@160.5.219.150:8443?encryption=none&fp=firefox&path=/edge/v1/connect&security=tls&sni=vk111-edge.maxleshax.icu&type=ws#🇩🇪 Германия 2 dataforest GmbH
-vless://4a29f1a9-34d0-45a6-b13d-2d4fa5d203e6@168.113.142.147:9443?encryption=none&fp=firefox&path=/edge/v1/connect&security=tls&sni=vk109-edge.maxleshax.icu&type=ws#🇩🇪 Германия 3 dataforest GmbH
-vless://4a29f1a9-34d0-45a6-b13d-2d4fa5d203e6@160.5.219.150:8443?encryption=none&fp=firefox&host=vk111-edge.maxleshax.icu&path=/edge/v1/connect&security=tls&sni=vk111-edge.maxleshax.icu&type=ws#🇩🇪 Германия 4 dataforest GmbH
-vless://a92573b2-9d32-4e0a-9c60-98a7232b7694@37.139.42.179:443?encryption=none&fp=firefox&path=/e8ws&security=tls&sni=vivozim.vyvoz-musora.cc&type=ws#🇩🇪 Германия 5 Need, L.L.C.-FZ
-vless://c5f7af63-f0f3-48bb-a48d-d5e957db6b22@37.139.42.179:443?encryption=none&fp=firefox&path=/e8ws&security=tls&sni=vivozim.vyvoz-musora.cc&type=ws#🇩🇪 Германия 6 Need, L.L.C.-FZ
-vless://eec8c543-2a7c-4545-a027-1947d8c220cb@13.143.141.74:15443?encryption=none&fp=firefox&path=/images&security=tls&sni=eh-ger2.country-tools.net&type=ws#🇩🇪 Германия 7 Cloudflare, Inc.
-vless://e88ef799-88ad-44ea-bc09-2f565553476a@216.58.201.10:443?encryption=none&fp=firefox&host=vpn-de-rfvngrbwnq-ey.a.run.app&security=tls&sni=google.tm&type=ws#🇩🇪 Германия 8 Hetzner Online GmbH
-vless://774c9b17-929d-464a-bff6-08fa22cc5742@91.215.43.114:443?encryption=none&fp=firefox&path=/gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd&security=tls&sni=session.stream-stars.org&type=ws#🇳🇱 Нидерланды 1 NovoServe B.V.
-vless://774c9b17-929d-464a-bff6-08fa22cc5742@95.129.236.149:443?encryption=none&fp=firefox&path=/gateway/v1/ws/ed538a1fa54bd54fb14352a847675357&security=tls&sni=d.nehtar.ru&type=ws#🇳🇱 Нидерланды 2 NovoServe B.V.
-vless://774c9b17-929d-464a-bff6-08fa22cc5742@91.215.43.114:443?encryption=none&fp=firefox&host=session.stream-stars.org&path=/gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bd&security=tls&sni=session.stream-stars.org&type=ws#🇳🇱 Нидерланды 3 NovoServe B.V.
-vless://548ede1c-2305-41ec-a50e-e088d2ec8dd2@185.178.208.140:443?encryption=none&fp=firefox&path=/api/v2/client/session/connect&security=tls&sni=git.fosonmine.site&type=ws#🇵🇱 Польша 1 Korbank S. A.
-vless://91946f13-a575-4895-826f-4f3120419a4f@185.178.208.140:443?encryption=none&fp=firefox&path=/api/v2/client/session/connect&security=tls&sni=git.fosonmine.site&type=ws#🇵🇱 Польша 2 Korbank S. A.
+vless://978d2a58-bd01-4b61-b953-dc8e66728460@91.107.182.189:993?encryption=none&fp=firefox&host=hw8.iranichergh.com.&security=tls&sni=hw8.iranichergh.com.&type=ws#🇩🇪 Германия 1 Hetzner Online GmbH
+vless://9c4e7a21-3f6d-4b8e-9a2c-5d7f1e8b3a6d@109.224.230.174:443?encryption=none&fp=firefox&host=wallweb-c01-o7kplz.cranl.net&path=/vless&security=tls&sni=wallweb-c01-o7kplz.cranl.net&type=ws#🇩🇪 Германия 2 ScaleBit Technologies, L.L.C.
 vless://a2fe6247-e0af-33e4-ffc8-32102454c573@109.123.227.30:443?encryption=none&fp=firefox&host=xray-e2vfrajc-workspace-obdg27.cloady.io&path=/a1d5764573bf8925&security=tls&sni=xray-e2vfrajc-workspace-obdg27.cloady.io&type=ws#🇦🇺 Австралия Contabo Asia Private Limited
 vless://6defdc56-a312-0002-aec8-d642338348e1@194.87.71.110:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=menugateway.obsch-self.co.uk&type=ws#🇰🇿 Казахстан Fedinyak Sergey Vyacheslavovich
-vless://46cb6ada-5fdc-4991-9281-5d50ec77245a@91.234.38.35:443?encryption=none&fp=firefox&host=irankabir-2.rezvan.site&security=tls&sni=irankabir-2.rezvan.site&type=ws#🇦🇪 ОАЭ ITGLOBAL COM DMCC
 vless://04716e85-9051-f320-8d18-a6e4396b80ac@209.126.77.206:443?encryption=none&fp=firefox&host=xray-fqer2v7f-workspace-v5kuc1.cloady.io&path=/ffeb22b7540ede98&security=tls&sni=xray-fqer2v7f-workspace-v5kuc1.cloady.io&type=ws#🇺🇸 США Contabo Inc.
-vless://3b97a1fb-c3c3-4652-82bf-0fb60af4f50e@45.144.53.129:443?encryption=none&fp=firefox&path=/media/ws/&security=tls&sni=westremote.bezl-self.co.uk&type=ws#🇫🇮 Финляндия H2NEXUS CLOUD SERVICES - FZCO
-vless://e88ef799-88ad-44ea-bc09-2f565553476a@172.253.152.166:443?encryption=none&fp=firefox&host=vpn-fr-rfvngrbwnq-od.a.run.app&security=tls&sni=www.google.tm&type=ws#🇫🇷 Франция OVH SAS

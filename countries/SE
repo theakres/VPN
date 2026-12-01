@@ -4,8 +4,6 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQqNCy0LXRhtC40Y8=
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@85.117.240.159:443?encryption=none&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp#🇸🇪 Швеция 1 Hostup AB
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.203:443?encryption=none&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se1.h1clayd.click&type=tcp#🇸🇪 Швеция 2 Hostup AB
-vless://89424034-d8de-4173-98b6-ef0a85b8c98f@85.117.240.159:443?encryption=none&fp=firefox&pbk=-3k0Z06HvmiT66CZAqOuJU30Bedk3FPppb8RscbnCFo&security=reality&sid=7a1d77c38b46e553&sni=f3bca5t.se5.h1clayd.shop&type=tcp#🇸🇪 Швеция 3 Hostup AB
-vless://6702b0a2-801f-000c-a5b1-024c87e151d1@192.144.14.217:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=H9fcn9PYzwPVE1egy37sbK04CCXE0dn4goOfiFFsIEs&security=reality&sid=acc22b7b5ba9dbf2&sni=rf.stich.my&type=tcp#🇸🇪 Швеция 4 Ilia Baikov
-vless://fb721937-6284-000b-9cbd-c3ba2cb66b4a@79.182.123.12:2096?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=fRppyprdYOZxftmc2eXUjjoHJSxTgBQy2P-G3bjz1FI&security=reality&sid=5740f6f1655aff2a&sni=edge-es.mntw.lol&type=tcp#🇸🇪 Швеция 5 NetCrafters OU
+vless://89424034-d8de-4173-98b6-ef0a85b8c98f@85.117.240.159:443?encryption=none&fp=firefox&path=/4976cd8bf3f6&pbk=oiey7eCpp5k4UB5uW4oPhT48SCmi2Fe615DDYrxe1DQ&security=reality&sid=8c2e0bea91576b8a&sni=74bd2fx.se5.h1clayd.shop&type=xhttp#🇸🇪 Швеция 1 Hostup AB
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@85.117.240.159:443?encryption=none&fp=firefox&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&security=reality&sid=5d790b096b251cd7&sni=6d0d3ct.se5.h1clayd.shop&type=tcp#🇸🇪 Швеция 2 Hostup AB
+vless://89424034-d8de-4173-98b6-ef0a85b8c98f@85.117.240.159:443?encryption=none&fp=firefox&pbk=69cyDeqND3BnADZahumWrlBKCgjEW7D9_d9UWS7-yhg&security=reality&serviceName=5cf02f416c89&sid=4a77484861415543&sni=f1a8d9g.se5.h1clayd.shop&type=grpc#🇸🇪 Швеция 3 Hostup AB
