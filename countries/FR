@@ -4,5 +4,7 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQpNGA0LDQvdGG0LjRjw==
-vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@95.133.247.20:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=dJqaQL_kSl2DFR7Dx3igZXhPuw1uW9d7XejtyYSvkGg&security=reality&sid=aaa2ba7d45c12957&sni=fr.atlanta-api.com&type=tcp#🇫🇷 Франция 1 INTERKVM HOST SRL
-vless://081fa8c0-724c-4b0a-aa76-6380ec91b387@82.202.179.113:443?encryption=none&fp=firefox&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=h5.smart-life.agency&type=grpc#🇫🇷 Франция 2 OVH SAS
+vless://f24c5157-1d27-4b3b-84fe-3e3c099347d5@31.59.190.52:443?encryption=none&extra={"xmux":{"cMaxReuseTimes":"256-512","hKeepAlivePeriod":30,"hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3000","maxConcurrency":"16-32"}}&fp=firefox&host=fl1.internium.forum&path=/connect&security=tls&sni=fl1.internium.forum&type=xhttp#🇫🇷 Франция 1 ESIMPSON LLC
+vless://f24c5157-1d27-4b3b-84fe-3e3c099347d5@31.59.190.52:443?encryption=none&fp=firefox&host=fl1.internium.forum&path=/connect&security=tls&sni=fl1.internium.forum&type=xhttp#🇫🇷 Франция 2 ESIMPSON LLC
+vless://6e7074b7-1af9-441d-9e01-2364e3eb8460@95.133.247.20:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=dJqaQL_kSl2DFR7Dx3igZXhPuw1uW9d7XejtyYSvkGg&security=reality&sid=aaa2ba7d45c12957&sni=fr.atlanta-api.com&type=tcp#🇫🇷 Франция 3 INTERKVM HOST SRL
+vless://081fa8c0-724c-4b0a-aa76-6380ec91b387@82.202.179.113:443?encryption=none&fp=firefox&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&security=reality&serviceName=google.storage.v2.Storage&sid=316d0a3751f3122d&sni=h5.smart-life.agency&type=grpc#🇫🇷 Франция 4 OVH SAS
