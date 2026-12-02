@@ -4,7 +4,8 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQktC10LvQuNC60L7QsdGA0LjRgtCw0L3QuNGP
-vless://65eb05a2-4e7f-46ef-a0a0-1bbc3b472ff1@178.107.49.44:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=178.107.49.44&type=tcp#🇬🇧 Великобритания 1 Packet Star Networks Limited
-vless://65eb05a2-4e7f-46ef-a0a0-1bbc3b472ff1@178.107.49.44:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&type=tcp#🇬🇧 Великобритания 2 Packet Star Networks Limited
-vless://7026097a-0c85-4a07-895c-58e3da1634c7@50.7.154.84:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.mediasvyaz.cc&type=tcp#🇬🇧 Великобритания 3 FDCservers.net
+vless://ac532d5e-2b9c-45a2-85df-37b3b74cffde@104.21.29.38:443?encryption=none&fp=firefox&host=fast-route-4aa49d-gw.staging-api-05a87c.workers.dev&path=/9dffa10cc2d3b317?ed=2560&security=tls&sni=fast-route-4aa49d-gw.staging-api-05a87c.workers.dev&type=ws#🇬🇧 Великобритания 1 AEZA GROUP LLC
+vless://536b3bb6-5c30-4db6-9036-eda873c01767@46.202.30.193:443?encryption=none&fp=firefox&host=worker3.tacemor185.workers.dev&path=/PRqCczzbfWhvkKK6&security=tls&sni=worker3.tacemor185.workers.dev&type=ws#🇬🇧 Великобритания 2 AEZA GROUP LLC
+vless://c2f1f999-365f-42a7-87e7-726cbd0753ae@188.114.98.0:443?encryption=none&fp=firefox&host=auth-api-8be4aa-gw.prod-relay-110934.workers.dev&path=/294dd38929bdec5b?ed=2560&security=tls&sni=auth-api-8be4aa-gw.prod-relay-110934.workers.dev&type=ws#🇬🇧 Великобритания 3 AEZA GROUP LLC
 vless://a0c3a699-b8ae-433d-b31e-e4d7cef4e066@87.106.150.183:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=3gx_0j_d4QYjJ8frtLk7fS0nJ6Bf87dKDIBtFvB6vXA&security=reality&sid=91b7c3a4e6d2f058&sni=photo.grani-gaming.shop&type=tcp#🇬🇧 Великобритания 4 IONOS SE
+vless://65eb05a2-4e7f-46ef-a0a0-1bbc3b472ff1@178.107.49.44:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=178.107.49.44&type=tcp#🇬🇧 Великобритания 5 Packet Star Networks Limited
