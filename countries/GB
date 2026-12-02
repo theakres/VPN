@@ -1,8 +1,0 @@
-#profile-update-interval: 1
-#profile-title: AkresVPN
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
-#support-url: https://t.me/AkresMC
-#profile-web-page-url: https://vpn.akres.fun
-#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQktC10LvQuNC60L7QsdGA0LjRgtCw0L3QuNGP
-vless://528dbfe8-d8bc-4fc6-b043-7f8997cffbfe@94.247.142.1:443?encryption=none&fp=firefox&host=fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV&security=tls&sni=fhDnGPNMch.0a6eW6e40i.WoRKErS.DeV&type=ws#🇬🇧 Великобритания 1 AEZA GROUP LLC
-vless://12df671d-90e8-42bc-819f-e96ccf1bbe26@50.7.154.84:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs&security=reality&sid=a8&sni=api.mediasvyaz.cc&type=tcp#🇬🇧 Великобритания 2 FDCservers.net

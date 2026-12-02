@@ -1,8 +1,0 @@
-#profile-update-interval: 1
-#profile-title: AkresVPN
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
-#support-url: https://t.me/AkresMC
-#profile-web-page-url: https://vpn.akres.fun
-#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQoNC+0YHRgdC40Y8=
-vless://7dde08b5-dc87-4eb3-9ec9-cd70c4f6048f@136.148.85.212:443?encryption=none&fp=firefox&host=layeriq.ru&path=/api/v4/assets/510f43f4aec5c08be74dbbcb3c964a8bd64815750bdb59ed/&security=tls&sni=layeriq.ru&type=xhttp#🇷🇺 Россия 1 Cloudflare, Inc.
-vless://0cfba3b9-17fb-4411-adff-d4d9d7902a70@144.31.49.204:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&security=tls&sni=ru.point.cookie-line.cc&type=tcp#🇷🇺 Россия 2 SERV.HOST GROUP LTD
