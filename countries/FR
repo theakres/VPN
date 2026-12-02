@@ -1,9 +1,0 @@
-#profile-update-interval: 1
-#profile-title: AkresVPN
-#subscription-userinfo: upload=0; download=0; total=0; expire=0
-#support-url: https://t.me/AkresMC
-#profile-web-page-url: https://vpn.akres.fun
-#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQpNGA0LDQvdGG0LjRjw==
-vless://2c901d22-8586-4682-8d6c-2634672b1517@153.52.84.75:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc&security=reality&sni=fr.ussr.party&type=tcp#🇫🇷 Франция 1 OVH SAS
-vless://33c9e314-46c8-4c6f-acb1-d1a6a4c77a1e@45.95.98.129:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=mbd06LKGZlQInmxNq_AOgRT_EuOMQyjX5ArfxoWpFWY&security=reality&sid=d14c88e86e91bf45&sni=fr.aether-runet.top&type=tcp#🇫🇷 Франция 2 OVH SAS
-vless://e47a6dd6-77ba-4752-9c26-0ae8e7d51e72@95.182.110.137:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=dJqaQL_kSl2DFR7Dx3igZXhPuw1uW9d7XejtyYSvkGg&security=reality&sid=aaa2ba7d45c12957&sni=fr.atlanta-api.com&type=tcp#🇫🇷 Франция 3 INTERKVM HOST SRL
