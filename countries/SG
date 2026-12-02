@@ -4,4 +4,6 @@
 #support-url: https://t.me/AkresMC
 #profile-web-page-url: https://vpn.akres.fun
 #announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQodC40L3Qs9Cw0L/Rg9GA
-vless://d6f86ea2-e932-1b5a-aa54-e5203d42c173@191.217.243.77:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&type=tcp#🇸🇬 Сингапур G-Core Labs S.A.
+vless://810d2d46-81e4-4a3a-a9e5-0ce91983b8ed@45.150.36.111:443?encryption=none&extra={"noGRPCHeader":false,"scMaxEachPostBytes":1000000,"scMinPostsIntervalMs":30,"scStreamUpServerSecs":"20-80","xPaddingBytes":"100-1000","xmux":{"cMaxReuseTimes":0,"hKeepAlivePeriod":30,"hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3600","maxConcurrency":0,"maxConnections":"1-2"}}&fp=firefox&pbk=PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8&security=reality&sid=0123456789abcdef&sni=www.sutd.edu.sg&type=xhttp#🇸🇬 Сингапур 1 Hetzner Online GmbH
+vless://810d2d46-81e4-4a3a-a9e5-0ce91983b8ed@45.150.36.111:443?encryption=none&fp=firefox&pbk=PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8&security=reality&sid=0123456789abcdef&sni=www.sutd.edu.sg&type=xhttp#🇸🇬 Сингапур 2 Hetzner Online GmbH
+vless://d6f86ea2-e932-1b5a-aa54-e5203d42c173@191.217.243.77:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=pI3tt1STrFmME-DWvLyRNkv1cOMvhjvZivgUUVb0uHw&security=reality&sid=165001f96060b6bd&sni=charts.larchstatic.com&type=tcp#🇸🇬 Сингапур 3 G-Core Labs S.A.

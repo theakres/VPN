@@ -1,0 +1,10 @@
+#profile-update-interval: 1
+#profile-title: AkresVPN
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/AkresMC
+#profile-web-page-url: https://vpn.akres.fun
+#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiBWTEVTUyA+IEhUVFBVcGdyYWRl
+vless://05b8bddf-ff28-4504-b12a-33df21f52319@2.27.243.120:443?encryption=none&fp=firefox&security=tls&sni=germanyhetz.onlineblog.ir&type=httpupgrade#🇳🇱 Нидерланды 1 PUSHPKT OU
+vless://05b8bddf-ff28-4504-b12a-33df21f52319@2.27.243.120:443?encryption=none&fp=firefox&host=germanyhetz.onlineblog.ir&security=tls&sni=germanyhetz.onlineblog.ir&type=httpupgrade#🇳🇱 Нидерланды 2 PUSHPKT OU
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@104.21.28.121:443?encryption=none&fp=firefox&host=3.66-02.kdns.fr&path=/75ORQgNr6jZIslIsSj&security=tls&sni=3.66-02.kdns.fr&type=httpupgrade#🇺🇸 США 1 MASSIVEGRID LTD
+vless://8b10a8a5-3761-4e56-ada9-f1b989c47fde@172.67.146.30:443?encryption=none&fp=firefox&host=3.66-02.kdns.fr&path=/75ORQgNr6jZIslIsSj&security=tls&sni=3.66-02.kdns.fr&type=httpupgrade#🇺🇸 США 2 MASSIVEGRID LTD

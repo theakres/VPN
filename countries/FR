@@ -1,0 +1,16 @@
+#profile-update-interval: 1
+#profile-title: AkresVPN
+#subscription-userinfo: upload=0; download=0; total=0; expire=0
+#support-url: https://t.me/AkresMC
+#profile-web-page-url: https://vpn.akres.fun
+#announce: base64:0JHQtdGB0L/Qu9Cw0YLQvdCw0Y8gVlBOINC/0L7QtNC/0LjRgdC60LAuCtCk0LjQu9GM0YLRgNCw0YbQuNGPOiDQpNGA0LDQvdGG0LjRjw==
+vless://8a55aaa4-afc2-4317-86c1-2d15dfb7cf29@94.103.183.68:10005?encryption=none&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&security=reality&serviceName=fbff9296e4c2&sid=5bdc33e6167b1475&sni=ec5a2bg.es2.h1clayd.click&type=grpc#🇫🇷 Франция 1 Orion Network Limited
+vless://8a55aaa4-afc2-4317-86c1-2d15dfb7cf29@94.103.183.68:10006?encryption=none&fp=firefox&path=/1ea3c31d6df9&pbk=tr6X8GNw07O9IWZDjEMbpAtZADdxINCV4R_cQe2BlGQ&security=reality&sid=dcbb9788acdda38b&sni=b99f90x.es2.h1clayd.click&type=xhttp#🇫🇷 Франция 2 Orion Network Limited
+vless://287a536d-4433-4d4e-b688-3fc5542b2a40@94.103.183.68:10005?encryption=none&fp=firefox&pbk=1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8&security=reality&serviceName=fbff9296e4c2&sid=5bdc33e6167b1475&sni=ec5a2bg.es2.h1clayd.click&type=grpc#🇫🇷 Франция 3 Orion Network Limited
+vless://287a536d-4433-4d4e-b688-3fc5542b2a40@94.103.183.68:10004?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&security=reality&sid=495b02e4ce9bacd3&sni=da1c91t.es2.h1clayd.click&type=tcp#🇫🇷 Франция 4 Orion Network Limited
+vless://8a55aaa4-afc2-4317-86c1-2d15dfb7cf29@94.103.183.68:10004?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ&security=reality&sid=495b02e4ce9bacd3&sni=da1c91t.es2.h1clayd.click&type=tcp#🇫🇷 Франция 5 Orion Network Limited
+vless://7dde08b5-dc87-4eb3-9ec9-cd70c4f6048f@136.148.85.171:1892?encryption=none&fp=firefox&path=/api/download&security=tls&sni=fr.vip-get.ru&type=ws#🇫🇷 Франция 6 SERV.HOST GROUP LTD
+vless://7dde08b5-dc87-4eb3-9ec9-cd70c4f6048f@213.176.73.220:8443?encryption=none&fp=firefox&path=/api/download&security=tls&sni=fr.vip-get.ru&type=ws#🇫🇷 Франция 7 SERV.HOST GROUP LTD
+vless://f24c5157-1d27-4b3b-84fe-3e3c099347d5@31.59.190.52:443?encryption=none&extra={"xmux":{"cMaxReuseTimes":"256-512","hKeepAlivePeriod":30,"hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3000","maxConcurrency":"16-32"}}&fp=firefox&host=fl1.internium.forum&path=/connect&security=tls&sni=fl1.internium.forum&type=xhttp#🇫🇷 Франция 8 ESIMPSON LLC
+vless://cd1ac04c-3dea-450b-b57b-2aa00f357353@50.7.244.131:8443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=iLtI3MZq_yv800TdWhYDV-33NUq6teuSQPE4utHpZl0&security=reality&sid=36733490cb&sni=vetmo.sywl5.ink&type=tcp#🇫🇷 Франция 9 FDCservers.net
+vless://8fbc4e21-5789-48da-afb8-99237d6c7975@194.24.161.110:9443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=8k-cuwBmUqNBKG8jG5uEHTd-R6-p0Z_QQVmZHhPnMw0&security=reality&sid=98166a0f74079d11&sni=par.ascl.dev&type=tcp#🇫🇷 Франция 10 Layer7 Networks GmbH
